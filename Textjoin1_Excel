@@ -1,0 +1,36 @@
+📊 Pengolahan Data Karyawan di Excel
+Deskripsi
+Proyek ini berfokus pada pengolahan dan penyusunan data karyawan menggunakan Microsoft Excel agar data menjadi lebih rapi, terstruktur, dan mudah dipahami.
+
+Dataset
+Data terdiri dari:
+Nama karyawan
+Nomor urut
+Inisial
+Divisi
+Tahun lahir
+Penempatan kerja
+Contoh:
+Christian Eka | 201 | CE | AKT | 1991 | HQ
+
+Tools & Teknik yang Digunakan
+Microsoft Excel
+Pengolahan dan penyusunan ulang data
+Pengelompokan informasi karyawan
+Formatting data agar konsisten
+
+Hasil
+Data karyawan tersusun lebih rapi dan terstruktur
+Informasi lebih mudah dibaca dan dipahami
+Data siap digunakan untuk kebutuhan administrasi atau analisis
+
+Tujuan Proyek
+Melatih pengolahan data karyawan di Excel
+Memahami pentingnya struktur data yang baik
+Meningkatkan kemampuan data cleaning dan formatting
+
+Insight
+Pengolahan data yang terstruktur sangat penting untuk mendukung pengambilan keputusan dan mempermudah analisis data di dunia kerja.
+
+Penutup
+Proyek ini merupakan latihan dasar dalam pengolahan data menggunakan Microsoft Excel sebagai bagian dari pengembangan keterampilan di bidang data.
